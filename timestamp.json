@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 88,
-  "snapshotId": "v0.2-20261203-llaser022",
-  "snapshotPath": "snapshots/v0.2-20261203-llaser022/snapshot.json",
-  "snapshotSha256": "5ab6f102ab8f90d2f88701e271a54596a2e9922e84c82f95fc5c51b792d475fc",
-  "snapshotLength": 42123,
-  "publishedAt": "2026-12-03T05:33:19.918Z",
-  "expiresAt": "2027-01-02T05:33:19.918Z",
-  "signature": "864e8802cc05eebb4365d2c70694dfda064a55150157d731d4b7a960cce380dc0c4c805b3ada78162a87ec8034b5cb4c1472ed0ca5acae241377161ad4782a01"
+  "version": 89,
+  "snapshotId": "v0.2-20261203-shared-window",
+  "snapshotPath": "snapshots/v0.2-20261203-shared-window/snapshot.json",
+  "snapshotSha256": "8456e41faeaf34f49e5195602f38df5e94f2e6301c37ccc4ca81d612a5771670",
+  "snapshotLength": 42735,
+  "publishedAt": "2026-12-03T06:55:55.601Z",
+  "expiresAt": "2027-01-02T06:55:55.601Z",
+  "signature": "cfe66eb6c83f211a515e4d1e759c9206db9820026cfb1b0cbe381a64ce7991d9441b3ca3c3ab62d68747cf00e802a17c7639f291c49dbb13354aa680bbaf8409"
 }
