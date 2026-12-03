@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 87,
-  "snapshotId": "v0.2-20261203-imu-tilt-desktop",
-  "snapshotPath": "snapshots/v0.2-20261203-imu-tilt-desktop/snapshot.json",
-  "snapshotSha256": "db21af4deec61a458bf55b11bcbe81ee9a13b2612fd16fc795a668d8fad333d9",
-  "snapshotLength": 42188,
-  "publishedAt": "2026-12-02T23:49:34.386Z",
-  "expiresAt": "2027-01-01T23:49:34.386Z",
-  "signature": "265c68629e3615c9ed34da5c6fbf182ad89db681332e95ff56c7512ef02582e6bb056df92e120d0bda13597874caa10e500981b7260339c9a130393f42bd8908"
+  "version": 88,
+  "snapshotId": "v0.2-20261203-llaser022",
+  "snapshotPath": "snapshots/v0.2-20261203-llaser022/snapshot.json",
+  "snapshotSha256": "5ab6f102ab8f90d2f88701e271a54596a2e9922e84c82f95fc5c51b792d475fc",
+  "snapshotLength": 42123,
+  "publishedAt": "2026-12-03T05:33:19.918Z",
+  "expiresAt": "2027-01-02T05:33:19.918Z",
+  "signature": "864e8802cc05eebb4365d2c70694dfda064a55150157d731d4b7a960cce380dc0c4c805b3ada78162a87ec8034b5cb4c1472ed0ca5acae241377161ad4782a01"
 }
