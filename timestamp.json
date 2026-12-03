@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 86,
-  "snapshotId": "v0.2-20261202-lds0144-llaser020",
-  "snapshotPath": "snapshots/v0.2-20261202-lds0144-llaser020/snapshot.json",
-  "snapshotSha256": "f2a7d29b3d54594c5911d81d9f677064374325bf89e41a2ccf005cbbab47792b",
-  "snapshotLength": 41989,
-  "publishedAt": "2026-12-02T07:56:52.000Z",
-  "expiresAt": "2027-01-01T07:56:52.000Z",
-  "signature": "c47b0cebd8ebe24d26613fe57fab2e5f445eeb3ac92261ba9b4c31e130cec5db38e62a9f29b93fec310951eee2ea3fca14efc5838d9b81a881b03160f4ca6d0a"
+  "version": 87,
+  "snapshotId": "v0.2-20261203-imu-tilt-desktop",
+  "snapshotPath": "snapshots/v0.2-20261203-imu-tilt-desktop/snapshot.json",
+  "snapshotSha256": "db21af4deec61a458bf55b11bcbe81ee9a13b2612fd16fc795a668d8fad333d9",
+  "snapshotLength": 42188,
+  "publishedAt": "2026-12-02T23:49:34.386Z",
+  "expiresAt": "2027-01-01T23:49:34.386Z",
+  "signature": "265c68629e3615c9ed34da5c6fbf182ad89db681332e95ff56c7512ef02582e6bb056df92e120d0bda13597874caa10e500981b7260339c9a130393f42bd8908"
 }
