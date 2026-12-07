@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 90,
-  "snapshotId": "v0.2-20261204-llaser-export",
-  "snapshotPath": "snapshots/v0.2-20261204-llaser-export/snapshot.json",
-  "snapshotSha256": "f24fe42e0e280536191c0675b32851ce3bab1f04adffd25947a6cea480e35063",
-  "snapshotLength": 42553,
-  "publishedAt": "2026-12-04T02:06:04.418Z",
-  "expiresAt": "2027-01-03T02:06:04.418Z",
-  "signature": "93c5e64e88ed9b93e2e6cd059b8296beadf2a2c7e5cc144932c7ba6009be2ed7448f153231cab402151a264bc156166b9408615815bfd90b0147272e9a7f010d"
+  "version": 91,
+  "snapshotId": "v0.2-20261207-lds-morgan-0146",
+  "snapshotPath": "snapshots/v0.2-20261207-lds-morgan-0146/snapshot.json",
+  "snapshotSha256": "bf1df9e44972fc8d97b45bb53e492597a1081697813b7958fde279925128bd10",
+  "snapshotLength": 42667,
+  "publishedAt": "2026-12-07T03:38:17.444Z",
+  "expiresAt": "2027-01-06T03:38:17.444Z",
+  "signature": "63d4fbcb518c8b2b9967dbac832ea945249ac3be3462d7295bd213f33ee71b9fed56e2708ec3225fb47e9b4ef7e08e7a7ef75956a2814bbd96fecb0ec5aae405"
 }
