@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 91,
-  "snapshotId": "v0.2-20261207-lds-morgan-0146",
-  "snapshotPath": "snapshots/v0.2-20261207-lds-morgan-0146/snapshot.json",
-  "snapshotSha256": "bf1df9e44972fc8d97b45bb53e492597a1081697813b7958fde279925128bd10",
-  "snapshotLength": 42667,
-  "publishedAt": "2026-12-07T03:38:17.444Z",
-  "expiresAt": "2027-01-06T03:38:17.444Z",
-  "signature": "63d4fbcb518c8b2b9967dbac832ea945249ac3be3462d7295bd213f33ee71b9fed56e2708ec3225fb47e9b4ef7e08e7a7ef75956a2814bbd96fecb0ec5aae405"
+  "version": 92,
+  "snapshotId": "v0.2-20261207-viewer-panels",
+  "snapshotPath": "snapshots/v0.2-20261207-viewer-panels/snapshot.json",
+  "snapshotSha256": "00e345bbbf750f2938f0c0e284dbcf8f767a3a7daf9ce0ba866830387a0af982",
+  "snapshotLength": 41285,
+  "publishedAt": "2026-12-07T05:31:59.304Z",
+  "expiresAt": "2027-01-06T05:31:59.304Z",
+  "signature": "6b51e020379d8643f897cf2623682256f044c8000f79bf39ce9837befd9d4bd5c0a3e4c63c228c3c8842ac975b24cb0a4279888bfcdbcb522fe1535a84db9101"
 }
