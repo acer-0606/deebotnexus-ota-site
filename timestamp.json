@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 92,
-  "snapshotId": "v0.2-20261207-viewer-panels",
-  "snapshotPath": "snapshots/v0.2-20261207-viewer-panels/snapshot.json",
-  "snapshotSha256": "00e345bbbf750f2938f0c0e284dbcf8f767a3a7daf9ce0ba866830387a0af982",
-  "snapshotLength": 41285,
-  "publishedAt": "2026-12-07T05:31:59.304Z",
-  "expiresAt": "2027-01-06T05:31:59.304Z",
-  "signature": "6b51e020379d8643f897cf2623682256f044c8000f79bf39ce9837befd9d4bd5c0a3e4c63c228c3c8842ac975b24cb0a4279888bfcdbcb522fe1535a84db9101"
+  "version": 93,
+  "snapshotId": "v0.2-20261208-connect-tools",
+  "snapshotPath": "snapshots/v0.2-20261208-connect-tools/snapshot.json",
+  "snapshotSha256": "01c1aac2468b5657158180db308968139724b52de9262ca6735b47e4dd21fa16",
+  "snapshotLength": 41303,
+  "publishedAt": "2026-12-08T08:26:51.000Z",
+  "expiresAt": "2027-01-07T08:26:51.000Z",
+  "signature": "225ae4e6d1a8e0bffc2b3f7b7bdf64f69f8ea417f749fc993e271d9cb9327b96fa149374c106e07d6a423238a6b32c54770c8314d16e4d0988cd93927f7fd000"
 }
