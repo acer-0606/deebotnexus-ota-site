@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 93,
-  "snapshotId": "v0.2-20261208-connect-tools",
-  "snapshotPath": "snapshots/v0.2-20261208-connect-tools/snapshot.json",
-  "snapshotSha256": "01c1aac2468b5657158180db308968139724b52de9262ca6735b47e4dd21fa16",
-  "snapshotLength": 41303,
-  "publishedAt": "2026-12-08T08:26:51.000Z",
-  "expiresAt": "2027-01-07T08:26:51.000Z",
-  "signature": "225ae4e6d1a8e0bffc2b3f7b7bdf64f69f8ea417f749fc993e271d9cb9327b96fa149374c106e07d6a423238a6b32c54770c8314d16e4d0988cd93927f7fd000"
+  "version": 94,
+  "snapshotId": "v0.2-20261208-ssh-adb",
+  "snapshotPath": "snapshots/v0.2-20261208-ssh-adb/snapshot.json",
+  "snapshotSha256": "16f5f72d67df41f2b7fd3a634abc3c6c311b745876b6b67fab195eb5089a7c9d",
+  "snapshotLength": 41297,
+  "publishedAt": "2026-12-08T09:26:02.000Z",
+  "expiresAt": "2027-01-07T09:26:02.000Z",
+  "signature": "2c1f4521806777deee417b8315a3e3e5a817d5c1a3bab14f053a44645e4ba6038a8185a604b2f6e47685106c90dcbaa76c0e6aaa8db3fdade39d54efe1955302"
 }
