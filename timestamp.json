@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 95,
-  "snapshotId": "v0.2-20261209-adb-profiles",
-  "snapshotPath": "snapshots/v0.2-20261209-adb-profiles/snapshot.json",
-  "snapshotSha256": "2c722c4015bdeceb6de2cdd2ee30182c4e98f442a266ba50d7fb6784502d027a",
-  "snapshotLength": 41302,
-  "publishedAt": "2026-12-09T02:03:51.000Z",
-  "expiresAt": "2027-01-08T02:03:51.000Z",
-  "signature": "d69ac347e35c22019c23d32a9121d5eff78e561a8c6021753d8f04aa31c2e310e018ed0fd69d3f015814b932dec158d1ab5d0777196f750422fe7a6899880806"
+  "version": 96,
+  "snapshotId": "v0.2-20261210-slam-log-viewer",
+  "snapshotPath": "snapshots/v0.2-20261210-slam-log-viewer/snapshot.json",
+  "snapshotSha256": "354097bbe57a259b9cb93020bda462659198567e67af671477eb745eb9f96285",
+  "snapshotLength": 43863,
+  "publishedAt": "2026-12-10T02:16:50.156Z",
+  "expiresAt": "2027-01-09T02:16:50.156Z",
+  "signature": "af26e41a6592bf0a041c7a2fc091755748b870bef68daf2d98325276df999e712f546f930193dc3d7aa0b2044d1e5669b04fbd5dbf9d068e07c9f84e299f6002"
 }
