@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 98,
-  "snapshotId": "v0.2-20261211-slam-log-viewer-mac-0.14.1",
-  "snapshotPath": "snapshots/v0.2-20261211-slam-log-viewer-mac-0.14.1/snapshot.json",
-  "snapshotSha256": "2640d677c14101e731ad66d978432843c5766e65e872635dedd6fe2e50355273",
-  "snapshotLength": 43826,
-  "publishedAt": "2026-12-11T06:39:45.873Z",
-  "expiresAt": "2027-01-10T06:39:45.873Z",
-  "signature": "901f8a3841c3b57bc28d57d61738e2c4e30ec02df30f0c3fa49a3a4f7e12a007ab7d6fb3c1aebd0c8032bd93de7036996f50394f427a63f6fc0b6760b3b2320e"
+  "version": 99,
+  "snapshotId": "v0.2-20261211-slam-log-viewer-win-0.14.1",
+  "snapshotPath": "snapshots/v0.2-20261211-slam-log-viewer-win-0.14.1/snapshot.json",
+  "snapshotSha256": "94f0f2680165315fadd035a98ec861a67ba57fba9db6644def01501cc5b6174c",
+  "snapshotLength": 43779,
+  "publishedAt": "2026-12-11T06:52:09.215Z",
+  "expiresAt": "2027-01-10T06:52:09.215Z",
+  "signature": "15b8c47900b254c893e0d53cfcbdb73c3498e103b93f5501561719e5f11090378690f02c31d4e00a0598d166dc398868416c0c6f7da529559cd2a9d66fd9b405"
 }
