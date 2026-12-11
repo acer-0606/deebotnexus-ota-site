@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 101,
-  "snapshotId": "v0.2-20261211-lds-log-viewer-0.1.48",
-  "snapshotPath": "snapshots/v0.2-20261211-lds-log-viewer-0.1.48/snapshot.json",
-  "snapshotSha256": "18817742b7b8c1e0e2eb96b68ecdce154567716e0c0b6c5357d985cf379e9be2",
-  "snapshotLength": 43887,
-  "publishedAt": "2026-12-11T08:01:05.216Z",
-  "expiresAt": "2027-01-10T08:01:05.216Z",
-  "signature": "f0036441d8577b0c29de76c5842ff1e2002b038609e14d8fd98af6123f1d422b9eb0eed97cb734e6778b37dbad8a2f2aec642883d5b222dbf81148ea03870e07"
+  "version": 102,
+  "snapshotId": "v0.2-20261211-slam-log-viewer-0.14.3",
+  "snapshotPath": "snapshots/v0.2-20261211-slam-log-viewer-0.14.3/snapshot.json",
+  "snapshotSha256": "7c9b62c50ccfb831dadd5c21cf084bcf60ca4c5628626ec5ab1d562fbde34e2c",
+  "snapshotLength": 43972,
+  "publishedAt": "2026-12-11T08:05:26.291Z",
+  "expiresAt": "2027-01-10T08:05:26.291Z",
+  "signature": "45789100298566112e54ace6076f305d259725f35cb5642e544b44319856aebf84dbcbf3719302bc2bc538e321fc38ca7a02fda1435905a2749e837cda57cb0c"
 }
