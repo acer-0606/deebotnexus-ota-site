@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 103,
-  "snapshotId": "v0.2-20261211-connect-tools-2690",
-  "snapshotPath": "snapshots/v0.2-20261211-connect-tools-2690/snapshot.json",
-  "snapshotSha256": "3c1322b3bc503c4cdbbde963acda30fa8b616187ff7d31ca17f4fb723142fa63",
-  "snapshotLength": 43906,
-  "publishedAt": "2026-12-11T08:26:21.645Z",
-  "expiresAt": "2027-01-10T08:26:21.645Z",
-  "signature": "d4035baba8945cfd991a6bacc716d418d3719330a2de748d7d52556eb95eed659a023d300d3c8d798a42e329d0db26fb64882534a10a2a36102fbefa1236a50a"
+  "version": 104,
+  "snapshotId": "v0.2-20261211-slam-log-viewer-0.14.4",
+  "snapshotPath": "snapshots/v0.2-20261211-slam-log-viewer-0.14.4/snapshot.json",
+  "snapshotSha256": "b7fc98beacc1aa3c7f0cf12d720d2eb9dffaf11d128fbf8bdc6e7e1059cadf59",
+  "snapshotLength": 43904,
+  "publishedAt": "2026-12-11T08:29:55.489Z",
+  "expiresAt": "2027-01-10T08:29:55.489Z",
+  "signature": "47b8acf53afdd7960eb72c44a0a5497ee39c98abb4d4f783b92e8a4fb51eb848077a53986afdaaa085b7989c5f033b5101760b4624e74a86472eb0472517440f"
 }
