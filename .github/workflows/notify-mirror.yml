@@ -1,12 +1,12 @@
 name: Notify OTA mirror
 on:
-  workflow_run:
-    workflows: ['pages build and deployment']
-    types: [completed]
+  push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
+  deployments: read
 
 concurrency:
   group: ota-notifications
@@ -14,29 +14,43 @@ concurrency:
 
 jobs:
   notify:
-    if: >-
-      github.event.workflow_run.conclusion == 'success' &&
-      github.event.workflow_run.event == 'dynamic' &&
-      github.event.workflow_run.path == 'dynamic/pages/pages-build-deployment' &&
-      github.event.workflow_run.head_repository.full_name == github.repository
+    if: github.ref == 'refs/heads/main' && github.repository == 'acer-0606/deebotnexus-ota-site'
     runs-on: ubuntu-latest
     environment: ota-mirror-notify
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
-      - name: Identify the OTA version activated by Pages
+      - name: Wait for this commit to deploy to Pages
         id: ota
         env:
           GH_TOKEN: ${{ github.token }}
-          DEPLOYED_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
           set -euo pipefail
-          tag=$(gh api "repos/$GITHUB_REPOSITORY/contents/timestamp.json?ref=$DEPLOYED_SHA" \
+          repo="repos/$GITHUB_REPOSITORY"
+          for attempt in {1..60}; do
+            head=$(gh api "$repo/git/ref/heads/main" --jq '.object.sha')
+            if [[ "$head" != "$GITHUB_SHA" ]]; then
+              echo "Superseded by a newer main commit"
+              exit 0
+            fi
+            deployment=$(gh api "$repo/deployments?environment=github-pages&sha=$GITHUB_SHA&per_page=1" --jq '.[0].id // empty')
+            if [[ -n "$deployment" ]]; then
+              state=$(gh api "$repo/deployments/$deployment/statuses?per_page=1" --jq '.[0].state // empty')
+              case "$state" in
+                success) break ;;
+                failure|error) echo "Pages deployment failed"; exit 1 ;;
+              esac
+            fi
+            sleep 8
+          done
+          [[ "${state:-}" == success ]] || { echo "Timed out waiting for Pages"; exit 1; }
+          tag=$(gh api "$repo/contents/timestamp.json?ref=$GITHUB_SHA" \
             -H 'Accept: application/vnd.github.raw+json' |
             jq -er '"ota-v\(.version)-\(.snapshotSha256[0:12])"')
           [[ "$tag" =~ ^ota-v[1-9][0-9]*-[0-9a-f]{12}$ ]]
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
 
       - name: Notify once per active snapshot
+        if: steps.ota.outputs.tag != ''
         env:
           TAG: ${{ steps.ota.outputs.tag }}
           MIRROR_KEY: ${{ secrets.OTA_MIRROR_NOTIFY_KEY }}
