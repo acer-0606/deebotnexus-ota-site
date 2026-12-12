@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 105,
-  "snapshotId": "v0.2-20261211-slam-log-viewer-0.14.5",
-  "snapshotPath": "snapshots/v0.2-20261211-slam-log-viewer-0.14.5/snapshot.json",
-  "snapshotSha256": "4709a22fe76d6b049b7b6e430b4792ea3fce75049cf6901bbe3f4d4cb3b5d77f",
-  "snapshotLength": 43856,
-  "publishedAt": "2026-12-11T09:15:53.690Z",
-  "expiresAt": "2027-01-10T09:15:53.690Z",
-  "signature": "f6dadd7b20b47a4754f40561ed607865aef2d8183d83c4d19325cd2ee557cabfc1a7ce305a92dda66be2cd7cf5631101d5482f9a6c4a10756ae0fb0a7bec0005"
+  "version": 106,
+  "snapshotId": "v0.2-20261212-adb-log-workflows",
+  "snapshotPath": "snapshots/v0.2-20261212-adb-log-workflows/snapshot.json",
+  "snapshotSha256": "f0f6f4136b09e64e345d49d40353d6df71ab21fb94f4e49ca44d3b041907230d",
+  "snapshotLength": 43725,
+  "publishedAt": "2026-12-12T02:10:07.590Z",
+  "expiresAt": "2027-01-11T02:10:07.590Z",
+  "signature": "9244614732039e79dff7d8dc8c3429bb1da9bb1716acfa214ee2a561b8bbe7fea9dfc26d5c42285ce42844c5344aa0655f94cb0c4ba34042b1e0217b4a16d00e"
 }
