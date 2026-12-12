@@ -31,6 +31,12 @@ snapshot targets 独立声明和校验。
 
 ## 局域网本地镜像
 
+本站在 `main` 的 GitHub Pages 部署成功后，通过
+[`Notify OTA mirror`](.github/workflows/notify-mirror.yml) 通知内网镜像。
+通知以本次部署的 `timestamp.json` 为准，同一版本和快照只通知一次。
+同步任务在独立私有仓库中运行。内网服务器主动连接 GitHub，并保留定时检查。
+通知或内网同步失败不影响公开站点和 Release 包下载。
+
 开发者可以在本机启动一个局域网 OTA 镜像服务，供同一局域网内的设备下载
 OTA。镜像服务会读取公开元数据，下载真实 `.dn-ota` release assets，
 按 snapshot target 里的 `sha256` 和 `length` 校验文件。snapshot 中保留

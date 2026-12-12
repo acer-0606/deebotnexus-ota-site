@@ -1,0 +1,64 @@
+name: Notify OTA mirror
+on:
+  workflow_run:
+    workflows: ['pages build and deployment']
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ota-notifications
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'dynamic' &&
+      github.event.workflow_run.path == 'dynamic/pages/pages-build-deployment' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    environment: ota-mirror-notify
+    timeout-minutes: 5
+    steps:
+      - name: Identify the OTA version activated by Pages
+        id: ota
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOYED_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          tag=$(gh api "repos/$GITHUB_REPOSITORY/contents/timestamp.json?ref=$DEPLOYED_SHA" \
+            -H 'Accept: application/vnd.github.raw+json' |
+            jq -er '"ota-v\(.version)-\(.snapshotSha256[0:12])"')
+          [[ "$tag" =~ ^ota-v[1-9][0-9]*-[0-9a-f]{12}$ ]]
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      - name: Notify once per active snapshot
+        env:
+          TAG: ${{ steps.ota.outputs.tag }}
+          MIRROR_KEY: ${{ secrets.OTA_MIRROR_NOTIFY_KEY }}
+          MIRROR_REPO: ${{ secrets.OTA_MIRROR_REPO }}
+        run: |
+          set -euo pipefail
+          umask 077
+          work=$(mktemp -d)
+          trap 'rm -rf "$work"' EXIT
+          printf '%s\n' "$MIRROR_KEY" > "$work/id"
+          unset MIRROR_KEY
+          echo '[ssh.github.com]:443 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$work/hosts"
+          export GIT_SSH_COMMAND="ssh -F /dev/null -o BatchMode=yes -o IdentitiesOnly=yes -i $work/id -o UserKnownHostsFile=$work/hosts -o StrictHostKeyChecking=yes"
+          remote="ssh://git@ssh.github.com:443/$MIRROR_REPO.git"
+          ref="refs/tags/$TAG"
+          existing=$(git ls-remote --refs "$remote" "$ref")
+          if [[ -n "$existing" ]]; then
+            echo "Already notified for $TAG"
+            exit 0
+          fi
+          # Only tag the receiver's own main commit. Never check out or run repository code.
+          git init -q --bare "$work/repo"
+          git -C "$work/repo" fetch --quiet --no-tags --depth=1 "$remote" refs/heads/main
+          git -C "$work/repo" push --quiet "$remote" "FETCH_HEAD:$ref"
+          echo "Notified mirror for $TAG"
