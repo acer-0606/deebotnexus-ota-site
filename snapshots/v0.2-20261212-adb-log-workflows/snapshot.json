@@ -1,0 +1,1122 @@
+{
+  "schemaVersion": 1,
+  "kind": "deebotOtaSnapshot",
+  "snapshotId": "v0.2-20261212-adb-log-workflows",
+  "channel": "stable",
+  "version": 106,
+  "publishedAt": "2026-12-12T02:10:07.590Z",
+  "minimumHostVersion": "0.1.0",
+  "metadata": [],
+  "targets": [
+    {
+      "targetId": "plugin:darwin-aarch64:service-automation-workflow:0.1.3",
+      "kind": "plugin",
+      "platform": "darwin-aarch64",
+      "id": "service-automation-workflow",
+      "name": "Service Automation Workflow",
+      "version": "0.1.3",
+      "hostVersion": {
+        "min": "0.2.5-mac.1",
+        "max": null
+      },
+      "assetName": "sha256-3fa6b578b2fd-service-automation-workflow-darwin-aarch64-0.1.3.dn-ota",
+      "sha256": "3fa6b578b2fd434dde8a210205fabcea77b4e975db178a3c2ae902c114f3f9af",
+      "length": 2802757,
+      "changelog": "Service automation workflow 0.1.3 for macOS.",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/service-automation-workflow",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-3fa6b578b2fd-service-automation-workflow-darwin-aarch64-0.1.3.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-3fa6b578b2fd-service-automation-workflow-darwin-aarch64-0.1.3.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:darwin-aarch64:steward-master:0.2.3",
+      "kind": "plugin",
+      "platform": "darwin-aarch64",
+      "id": "steward-master",
+      "name": "Steward 配置管理",
+      "version": "0.2.3",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-09e2a1519b51-steward-master-darwin-aarch64-0.2.3.dn-ota",
+      "sha256": "09e2a1519b513eed1f6c66a1b42083bd32c185ad5d66c41d8cb3851ccf100795",
+      "length": 952233,
+      "changelog": "Steward master 0.2.3 for macOS.",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/steward-master",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-09e2a1519b51-steward-master-darwin-aarch64-0.2.3.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-09e2a1519b51-steward-master-darwin-aarch64-0.2.3.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:windows-x86_64:service-automation-workflow:0.1.3",
+      "kind": "plugin",
+      "platform": "windows-x86_64",
+      "id": "service-automation-workflow",
+      "name": "Service Automation Workflow",
+      "version": "0.1.3",
+      "hostVersion": {
+        "min": "0.2.5-win.1",
+        "max": null
+      },
+      "assetName": "sha256-1b34c5cf0c0d-service-automation-workflow-windows-x86_64-0.1.3.dn-ota",
+      "sha256": "1b34c5cf0c0dbba6ee19cb0b56983b1e9bd183050f1498067d055861844564c7",
+      "length": 4559978,
+      "changelog": "Service automation workflow 0.1.3 for Windows.",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/service-automation-workflow",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-1b34c5cf0c0d-service-automation-workflow-windows-x86_64-0.1.3.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-1b34c5cf0c0d-service-automation-workflow-windows-x86_64-0.1.3.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:windows-x86_64:steward-master:0.2.3",
+      "kind": "plugin",
+      "platform": "windows-x86_64",
+      "id": "steward-master",
+      "name": "Steward 配置管理",
+      "version": "0.2.3",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-83aea7af8186-steward-master-windows-x86_64-0.2.3.dn-ota",
+      "sha256": "83aea7af81860fd0098ff28823ddb98c7c0b2440f33f315a7ecb647e50855068",
+      "length": 2277520,
+      "changelog": "Steward master 0.2.3 for Windows.",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/steward-master",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-83aea7af8186-steward-master-windows-x86_64-0.2.3.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-83aea7af8186-steward-master-windows-x86_64-0.2.3.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:linux-x86_64:imu-wheel-viewer:0.1.13",
+      "kind": "plugin",
+      "platform": "linux-x86_64",
+      "id": "imu-wheel-viewer",
+      "name": "IMU/Wheel 分析器",
+      "version": "0.1.13",
+      "hostVersion": {
+        "min": "0.2.9-0",
+        "max": null
+      },
+      "assetName": "sha256-821450f5d421-imu-wheel-viewer-linux-x86_64-0.1.13.dn-ota",
+      "sha256": "821450f5d421b74550359f9d45ec8fabc5ee8e77c18affbb340478da167f9550",
+      "length": 66314,
+      "changelog": "DeebotNexus bundled plugin release for Ubuntu.",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/imu-wheel-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-821450f5d421-imu-wheel-viewer-linux-x86_64-0.1.13.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-821450f5d421-imu-wheel-viewer-linux-x86_64-0.1.13.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:linux-x86_64:pose-trajectory-viewer:0.1.0",
+      "kind": "plugin",
+      "platform": "linux-x86_64",
+      "id": "pose-trajectory-viewer",
+      "name": "Pose 轨迹分析器",
+      "version": "0.1.0",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-bc249e1dbe2a-pose-trajectory-viewer-linux-x86_64-0.1.0.dn-ota",
+      "sha256": "bc249e1dbe2a90fb8d495a07e4ede303ea88bf4220593a8fe3cc2434fbadebcf",
+      "length": 1103286,
+      "changelog": "DeebotNexus bundled plugin release for Ubuntu.",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/pose-trajectory-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-bc249e1dbe2a-pose-trajectory-viewer-linux-x86_64-0.1.0.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-bc249e1dbe2a-pose-trajectory-viewer-linux-x86_64-0.1.0.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:linux-x86_64:sensor-3d-viewer:0.1.6",
+      "kind": "plugin",
+      "platform": "linux-x86_64",
+      "id": "sensor-3d-viewer",
+      "name": "Sensor 3D Viewer",
+      "version": "0.1.6",
+      "hostVersion": {
+        "min": "0.2.5-linux.1",
+        "max": null
+      },
+      "assetName": "sha256-e5c63f96e219-sensor-3d-viewer-linux-x86_64-0.1.6.dn-ota",
+      "sha256": "e5c63f96e219ce05d65e55c3af1a0b26a47d7c5b8f9b886e8055a4471a01e5b7",
+      "length": 594524,
+      "changelog": "DeebotNexus bundled plugin release for Ubuntu.",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/sensor-3d-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-e5c63f96e219-sensor-3d-viewer-linux-x86_64-0.1.6.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-e5c63f96e219-sensor-3d-viewer-linux-x86_64-0.1.6.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:linux-x86_64:service-automation-workflow:0.1.3",
+      "kind": "plugin",
+      "platform": "linux-x86_64",
+      "id": "service-automation-workflow",
+      "name": "Service Automation Workflow",
+      "version": "0.1.3",
+      "hostVersion": {
+        "min": "0.2.5-linux.1",
+        "max": null
+      },
+      "assetName": "sha256-ab2567010c5a-service-automation-workflow-linux-x86_64-0.1.3.dn-ota",
+      "sha256": "ab2567010c5a035127e4ba07adee51379667112dc9310a26b82b5f45c3fd90ba",
+      "length": 3076230,
+      "changelog": "DeebotNexus bundled plugin release for Ubuntu.",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/service-automation-workflow",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-ab2567010c5a-service-automation-workflow-linux-x86_64-0.1.3.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-ab2567010c5a-service-automation-workflow-linux-x86_64-0.1.3.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:linux-x86_64:steward-master:0.2.3",
+      "kind": "plugin",
+      "platform": "linux-x86_64",
+      "id": "steward-master",
+      "name": "Steward 配置管理",
+      "version": "0.2.3",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-8c21e88549bb-steward-master-linux-x86_64-0.2.3.dn-ota",
+      "sha256": "8c21e88549bb2f943d4440af2cf256c2126d57b0bd9fe49dbe9fdfb33c27a905",
+      "length": 1054348,
+      "changelog": "DeebotNexus bundled plugin release for Ubuntu.",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/steward-master",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-8c21e88549bb-steward-master-linux-x86_64-0.2.3.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-8c21e88549bb-steward-master-linux-x86_64-0.2.3.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "app:linux-x86_64:0.2.10-linux.1",
+      "kind": "app",
+      "platform": "linux-x86_64",
+      "version": "0.2.10-linux.1",
+      "assetName": "sha256-c6176b555c58-DeebotNexus-ubuntu.dn-ota",
+      "sha256": "c6176b555c58ad12cd6c1ddb6070de78ab500935fd4744f6f739e0c2bd534c9f",
+      "length": 89516406,
+      "payloadSha256": "c3cea9d18270591603e457a0d1b757d304e6ef256b4f2ef09a75b1de21dfb8c3",
+      "tauriSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTelFpK2diWXIxTXlDRnU5dHUrQ0JBcFhXY0xhQ3pGYlNQckpmVVRwaEtkUS9jRnFRTmJZRm1vZWdmamc5V01yeU53SlE2Q0Vjc0Noay9lV2Y2aGRTT3dkQllMRTg5Z2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg5ODkxNzAxCWZpbGU6RGVlYm90TmV4dXNfMC4yLjEwLWxpbnV4LjFfYW1kNjQuQXBwSW1hZ2UKVTNYaVpaelhDVkN5ZmdSL05nbk93cnV0VFFqdUpqMWVVb0VydTRFOTBnZ0RoZVB5Z0R0ZzVYTkovQmVrYUkxQnNSSVE1QzNnbTIxWlB2RlFkczlCQWc9PQo=",
+      "encryption": {
+        "format": "dn-ota",
+        "payloadPath": "payloads/DeebotNexus_0.2.10-linux.1_amd64.AppImage",
+        "keyId": "main-app-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-c6176b555c58-DeebotNexus-ubuntu.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-c6176b555c58-DeebotNexus-ubuntu.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:darwin-aarch64:serial-proxy:0.2.0",
+      "kind": "plugin",
+      "platform": "darwin-aarch64",
+      "id": "serial-proxy",
+      "name": "串口链路台",
+      "version": "0.2.0",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-227576b14d4b-serial-proxy-darwin-aarch64-0.2.0.dn-ota",
+      "sha256": "227576b14d4b6761f80876b2e2567b0323029f834d25dbaa0ac541a066786b86",
+      "length": 938452,
+      "changelog": "首次发布串口链路台，含TCP背压下停止与关闭修复",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/serial-proxy",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-227576b14d4b-serial-proxy-darwin-aarch64-0.2.0.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-227576b14d4b-serial-proxy-darwin-aarch64-0.2.0.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:windows-x86_64:serial-proxy:0.2.0",
+      "kind": "plugin",
+      "platform": "windows-x86_64",
+      "id": "serial-proxy",
+      "name": "串口链路台",
+      "version": "0.2.0",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-574043ffac89-serial-proxy-windows-x86_64-0.2.0.dn-ota",
+      "sha256": "574043ffac89adde0bcdd5fc85341771a788bec93c6ae19af625877a7a7abff0",
+      "length": 2253111,
+      "changelog": "首次发布串口链路台，含TCP背压下停止与关闭修复",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/serial-proxy",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-574043ffac89-serial-proxy-windows-x86_64-0.2.0.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-574043ffac89-serial-proxy-windows-x86_64-0.2.0.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:linux-x86_64:lds-2d-viewer:0.2.4",
+      "kind": "plugin",
+      "platform": "linux-x86_64",
+      "id": "lds-2d-viewer",
+      "name": "LDS 实时查看器",
+      "version": "0.2.4",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-3284022ba9dc-lds-2d-viewer-linux-x86_64-0.2.4.dn-ota",
+      "sha256": "3284022ba9dc489bf936b691e6dffaa9b30fb9323d89b2815f531ea8713b6899",
+      "length": 195627,
+      "changelog": "LDS real-point inspection, wheel keyboard control and serial proxy reliability updates",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/lds-2d-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-3284022ba9dc-lds-2d-viewer-linux-x86_64-0.2.4.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-3284022ba9dc-lds-2d-viewer-linux-x86_64-0.2.4.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:linux-x86_64:lds-log-viewer:0.1.10",
+      "kind": "plugin",
+      "platform": "linux-x86_64",
+      "id": "lds-log-viewer",
+      "name": "LDS 日志查看器",
+      "version": "0.1.10",
+      "hostVersion": {
+        "min": "0.2.9-0",
+        "max": null
+      },
+      "assetName": "sha256-d6dc15ac1807-lds-log-viewer-linux-x86_64-0.1.10.dn-ota",
+      "sha256": "d6dc15ac1807e534740e90568c59615303b4fee215ef235fa7c4a8bc535b34c7",
+      "length": 2212569,
+      "changelog": "LDS real-point inspection, wheel keyboard control and serial proxy reliability updates",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/lds-log-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-d6dc15ac1807-lds-log-viewer-linux-x86_64-0.1.10.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-d6dc15ac1807-lds-log-viewer-linux-x86_64-0.1.10.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:linux-x86_64:serial-proxy:0.2.0",
+      "kind": "plugin",
+      "platform": "linux-x86_64",
+      "id": "serial-proxy",
+      "name": "串口链路台",
+      "version": "0.2.0",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-51ae44ab3996-serial-proxy-linux-x86_64-0.2.0.dn-ota",
+      "sha256": "51ae44ab3996bef924c95dbdccbbfb71adbf37c5f525ec912cefffd8d6e2242b",
+      "length": 1038478,
+      "changelog": "LDS real-point inspection, wheel keyboard control and serial proxy reliability updates",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/serial-proxy",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-51ae44ab3996-serial-proxy-linux-x86_64-0.2.0.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-51ae44ab3996-serial-proxy-linux-x86_64-0.2.0.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:linux-x86_64:wheel-keyboard-control:0.1.0",
+      "kind": "plugin",
+      "platform": "linux-x86_64",
+      "id": "wheel-keyboard-control",
+      "name": "双轮键盘遥控",
+      "version": "0.1.0",
+      "hostVersion": {
+        "min": "0.2.10-0",
+        "max": null
+      },
+      "assetName": "sha256-798a33ab340c-wheel-keyboard-control-linux-x86_64-0.1.0.dn-ota",
+      "sha256": "798a33ab340c64e8a8d572cbcc10d5862522e76003ae0bf3d64df69317beb400",
+      "length": 121884,
+      "changelog": "LDS real-point inspection, wheel keyboard control and serial proxy reliability updates",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/wheel-keyboard-control",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-798a33ab340c-wheel-keyboard-control-linux-x86_64-0.1.0.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-798a33ab340c-wheel-keyboard-control-linux-x86_64-0.1.0.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:darwin-aarch64:wheel-keyboard-control:0.1.1",
+      "kind": "plugin",
+      "platform": "darwin-aarch64",
+      "id": "wheel-keyboard-control",
+      "name": "双轮键盘遥控",
+      "version": "0.1.1",
+      "hostVersion": {
+        "min": "0.2.11-0",
+        "max": null
+      },
+      "assetName": "sha256-a7ba4ad6f8b4-wheel-keyboard-control-darwin-aarch64-0.1.1.dn-ota",
+      "sha256": "a7ba4ad6f8b4fdeeb001091001e61e2b37d61573510bfdb372e6b1167b4b90b8",
+      "length": 127065,
+      "changelog": "修复首次打开空白；列表正常关闭，页面隐藏保留控制；关闭释放按键和浮层，重开空闲。需先升级主程序至 0.2.11。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/wheel-keyboard-control",
+        "keyId": "plugin-ota-v1"
+      },
+      "source": {
+        "repo": ".",
+        "gitHead": "bf72330501c7e56ab05b0852ec3c5879cd6d1ebf"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-a7ba4ad6f8b4-wheel-keyboard-control-darwin-aarch64-0.1.1.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-a7ba4ad6f8b4-wheel-keyboard-control-darwin-aarch64-0.1.1.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:windows-x86_64:wheel-keyboard-control:0.1.1",
+      "kind": "plugin",
+      "platform": "windows-x86_64",
+      "id": "wheel-keyboard-control",
+      "name": "双轮键盘遥控",
+      "version": "0.1.1",
+      "hostVersion": {
+        "min": "0.2.11-0",
+        "max": null
+      },
+      "assetName": "sha256-96cd0a691594-wheel-keyboard-control-windows-x86_64-0.1.1.dn-ota",
+      "sha256": "96cd0a691594e157904553ec0639885e17a291d68761b598c6e57cb449b786c9",
+      "length": 127067,
+      "changelog": "修复首次打开空白；列表正常关闭，页面隐藏保留控制；关闭释放按键和浮层，重开空闲。需先升级主程序至 0.2.11。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/wheel-keyboard-control",
+        "keyId": "plugin-ota-v1"
+      },
+      "source": {
+        "repo": ".",
+        "gitHead": "bf72330501c7e56ab05b0852ec3c5879cd6d1ebf"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-96cd0a691594-wheel-keyboard-control-windows-x86_64-0.1.1.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-96cd0a691594-wheel-keyboard-control-windows-x86_64-0.1.1.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:darwin-aarch64:lds-2d-viewer:0.2.8",
+      "kind": "plugin",
+      "platform": "darwin-aarch64",
+      "id": "lds-2d-viewer",
+      "name": "LDS 实时查看器",
+      "version": "0.2.8",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-4d66fa271db0-lds-2d-viewer-darwin-aarch64-0.2.8.dn-ota",
+      "sha256": "4d66fa271db0ccc2163330e769d74283e4575fca403af7d0da6de7b6b7b39bfb",
+      "length": 211107,
+      "changelog": "实时查看工具分组折叠，状态与测量读数可选择复制，画布支持快捷复制指针读数。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/lds-2d-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-4d66fa271db0-lds-2d-viewer-darwin-aarch64-0.2.8.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-4d66fa271db0-lds-2d-viewer-darwin-aarch64-0.2.8.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:windows-x86_64:lds-2d-viewer:0.2.8",
+      "kind": "plugin",
+      "platform": "windows-x86_64",
+      "id": "lds-2d-viewer",
+      "name": "LDS 实时查看器",
+      "version": "0.2.8",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-446eacaef8f1-lds-2d-viewer-windows-x86_64-0.2.8.dn-ota",
+      "sha256": "446eacaef8f179cf7d02ddb037c3052627932278f379e399bbef727795dbb6f0",
+      "length": 211113,
+      "changelog": "实时查看工具分组折叠，状态与测量读数可选择复制，画布支持快捷复制指针读数。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/lds-2d-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-446eacaef8f1-lds-2d-viewer-windows-x86_64-0.2.8.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-446eacaef8f1-lds-2d-viewer-windows-x86_64-0.2.8.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:darwin-aarch64:imu-wheel-viewer:0.1.29",
+      "kind": "plugin",
+      "platform": "darwin-aarch64",
+      "id": "imu-wheel-viewer",
+      "name": "IMU/Wheel 分析器",
+      "version": "0.1.29",
+      "hostVersion": {
+        "min": "0.2.18-mac.1",
+        "max": null
+      },
+      "assetName": "sha256-2725b3ffd5bc-imu-wheel-viewer-darwin-aarch64-0.1.29.dn-ota",
+      "sha256": "2725b3ffd5bcee2dcec1553b44d20139f2707fbb1b41b70e85dc4110c204fe43",
+      "length": 1432399,
+      "changelog": "分析工具分组折叠，实时读数与路径可选中复制，优化窄窗口及事件浮窗交互。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/imu-wheel-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-2725b3ffd5bc-imu-wheel-viewer-darwin-aarch64-0.1.29.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-2725b3ffd5bc-imu-wheel-viewer-darwin-aarch64-0.1.29.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:windows-x86_64:imu-wheel-viewer:0.1.29",
+      "kind": "plugin",
+      "platform": "windows-x86_64",
+      "id": "imu-wheel-viewer",
+      "name": "IMU/Wheel 分析器",
+      "version": "0.1.29",
+      "hostVersion": {
+        "min": "0.2.17-win.1",
+        "max": null
+      },
+      "assetName": "sha256-380d4901c409-imu-wheel-viewer-windows-x86_64-0.1.29.dn-ota",
+      "sha256": "380d4901c409e8c88baf9edf15265398daa04e76be362892a753f2fdfb4a9e9e",
+      "length": 3039855,
+      "changelog": "分析工具分组折叠，实时读数与路径可选中复制，优化窄窗口及事件浮窗交互。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/imu-wheel-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-380d4901c409-imu-wheel-viewer-windows-x86_64-0.1.29.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-380d4901c409-imu-wheel-viewer-windows-x86_64-0.1.29.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:darwin-aarch64:pose-trajectory-viewer:0.1.1",
+      "kind": "plugin",
+      "platform": "darwin-aarch64",
+      "id": "pose-trajectory-viewer",
+      "name": "Pose 轨迹分析器",
+      "version": "0.1.1",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-d82e7e9810c6-pose-trajectory-viewer-darwin-aarch64-0.1.1.dn-ota",
+      "sha256": "d82e7e9810c6f0586333cb03058a3e8b3ea95f3a5e14b960899e243af9f90e17",
+      "length": 937949,
+      "changelog": "轨迹工具分组折叠，改善窄窗导航、状态布局和实时读数复制。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/pose-trajectory-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-d82e7e9810c6-pose-trajectory-viewer-darwin-aarch64-0.1.1.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-d82e7e9810c6-pose-trajectory-viewer-darwin-aarch64-0.1.1.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:windows-x86_64:pose-trajectory-viewer:0.1.1",
+      "kind": "plugin",
+      "platform": "windows-x86_64",
+      "id": "pose-trajectory-viewer",
+      "name": "Pose 轨迹分析器",
+      "version": "0.1.1",
+      "hostVersion": {
+        "min": "0.2.7-0",
+        "max": null
+      },
+      "assetName": "sha256-7eed3ab9f265-pose-trajectory-viewer-windows-x86_64-0.1.1.dn-ota",
+      "sha256": "7eed3ab9f26513b994bc19da936e3ebe9c95212cd3f6dbb3bb4d5e9e012b5166",
+      "length": 2640373,
+      "changelog": "轨迹工具分组折叠，改善窄窗导航、状态布局和实时读数复制。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/pose-trajectory-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-7eed3ab9f265-pose-trajectory-viewer-windows-x86_64-0.1.1.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-7eed3ab9f265-pose-trajectory-viewer-windows-x86_64-0.1.1.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:darwin-aarch64:sensor-3d-viewer:0.1.11",
+      "kind": "plugin",
+      "platform": "darwin-aarch64",
+      "id": "sensor-3d-viewer",
+      "name": "Sensor 3D Viewer",
+      "version": "0.1.11",
+      "hostVersion": {
+        "min": "0.2.12-mac.1",
+        "max": null
+      },
+      "assetName": "sha256-5eb517bd84d5-sensor-3d-viewer-darwin-aarch64-0.1.11.dn-ota",
+      "sha256": "5eb517bd84d5c30dac4c15bc33afeaeaac256d99c5338f982232a7aa8493d9d1",
+      "length": 613642,
+      "changelog": "工具栏支持独立分组折叠，点选、测距和统计信息可选择复制，优化窄窗口和深浅主题。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/sensor-3d-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-5eb517bd84d5-sensor-3d-viewer-darwin-aarch64-0.1.11.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-5eb517bd84d5-sensor-3d-viewer-darwin-aarch64-0.1.11.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:windows-x86_64:sensor-3d-viewer:0.1.11",
+      "kind": "plugin",
+      "platform": "windows-x86_64",
+      "id": "sensor-3d-viewer",
+      "name": "Sensor 3D Viewer",
+      "version": "0.1.11",
+      "hostVersion": {
+        "min": "0.2.12-win.1",
+        "max": null
+      },
+      "assetName": "sha256-17c3c39385f1-sensor-3d-viewer-windows-x86_64-0.1.11.dn-ota",
+      "sha256": "17c3c39385f185bc489e112ae503e658046ef8879dab2fcfb92a19ab7b34b21e",
+      "length": 613643,
+      "changelog": "工具栏支持独立分组折叠，点选、测距和统计信息可选择复制，优化窄窗口和深浅主题。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/sensor-3d-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-17c3c39385f1-sensor-3d-viewer-windows-x86_64-0.1.11.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-17c3c39385f1-sensor-3d-viewer-windows-x86_64-0.1.11.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "connectToolsBundle:connect-tools-configs:2026.12.11.1",
+      "kind": "connectToolsBundle",
+      "id": "connect-tools-configs",
+      "bundleId": "connect-tools-configs",
+      "name": "Connect Tools Product Configs",
+      "version": "2026.12.11.1",
+      "assetName": "sha256-180396577d60-connect-tools-configs-2026.12.11.1.dn-ota",
+      "sha256": "180396577d60a2349e858a9a8712ee8da06ecfecadbfcc676011b824b745b910",
+      "length": 13608,
+      "changelog": "新增 zj2690_mr153 已知 IP 和 USB ADB 部署配置，两种方式均沿用 2655 的 Medusa ARM32 部署流程。",
+      "encryption": {
+        "format": "dn-ota",
+        "keyId": "connect-tools-ota-v1",
+        "payloadRoot": "payloads/connect-tools"
+      },
+      "source": {
+        "repo": "subrepos/connect-tools-configs",
+        "gitHead": "0473e3257b75e49f7b7df90304233c555986dfbe"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-180396577d60-connect-tools-configs-2026.12.11.1.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-180396577d60-connect-tools-configs-2026.12.11.1.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:darwin-aarch64:slam-log-viewer:0.14.5",
+      "kind": "plugin",
+      "platform": "darwin-aarch64",
+      "id": "slam-log-viewer",
+      "name": "SLAM 日志查看器",
+      "version": "0.14.5",
+      "hostVersion": {
+        "min": "0.2.17-mac.1",
+        "max": null
+      },
+      "assetName": "sha256-e1bec39f6ced-slam-log-viewer-darwin-aarch64-0.14.5.dn-ota",
+      "sha256": "e1bec39f6cedca033cb37541593f45d2c69d846c0d53f4429271ec9ebba103ac",
+      "length": 900284,
+      "changelog": "修复轮转日志从一条记录中间开始时无法加载的问题。自动识别完整记录，提示跳过的字节数和首个可回放点云序号。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/slam-log-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-e1bec39f6ced-slam-log-viewer-darwin-aarch64-0.14.5.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-e1bec39f6ced-slam-log-viewer-darwin-aarch64-0.14.5.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:windows-x86_64:slam-log-viewer:0.14.5",
+      "kind": "plugin",
+      "platform": "windows-x86_64",
+      "id": "slam-log-viewer",
+      "name": "SLAM 日志查看器",
+      "version": "0.14.5",
+      "hostVersion": {
+        "min": "0.2.16-win.1",
+        "max": null
+      },
+      "assetName": "sha256-3edc6be9f213-slam-log-viewer-windows-x86_64-0.14.5.dn-ota",
+      "sha256": "3edc6be9f213b3f7a00dffc7c4d2fb1b5a76148254bb5c1318a95e7b1df5df82",
+      "length": 2304372,
+      "changelog": "修复轮转日志从一条记录中间开始时无法加载的问题。自动识别完整记录，提示跳过的字节数和首个可回放点云序号。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/slam-log-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-3edc6be9f213-slam-log-viewer-windows-x86_64-0.14.5.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-3edc6be9f213-slam-log-viewer-windows-x86_64-0.14.5.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "app:darwin-aarch64:0.2.27-mac.1",
+      "kind": "app",
+      "platform": "darwin-aarch64",
+      "version": "0.2.27-mac.1",
+      "assetName": "sha256-abd950677e6c-DeebotNexus-mac.dn-ota",
+      "sha256": "abd950677e6cc26c08f40345ea13bc82997ec6055c796fe13b9f44f3cd63aa80",
+      "length": 14517633,
+      "payloadSha256": "0b9c8426a5532713893f8c0a65fc72a79b85df709bfe4ce4f1f53465a442d53f",
+      "tauriSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTelFpK2diWXIxTS9uenpMUnlpaG9xc2lhQ2JLazZEU1k1UG9Ka2hPYWJiYk84dm9Udngzdk9JSW5uVXd1cUFRZzRYOENNME5IZHg4RzBQNmhQRHpRZTVIVm1ZTjVqclFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQxMTY4CWZpbGU6RGVlYm90TmV4dXMuYXBwLnRhci5negpPNTdhL2kvS29yQkYyY0VaeGhISnRsU0pCOEppSU13UEEyV05HNGNQUFF5aDVLaVhxc2t3aE8xTVVGRHV1S09WcWRJSlFZam5HdkZ0M3hWbGhqcldEdz09Cg==",
+      "encryption": {
+        "format": "dn-ota",
+        "payloadPath": "payloads/DeebotNexus.app.tar.gz",
+        "keyId": "main-app-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-abd950677e6c-DeebotNexus-mac.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-abd950677e6c-DeebotNexus-mac.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "app:windows-x86_64:0.2.26-win.1",
+      "kind": "app",
+      "platform": "windows-x86_64",
+      "version": "0.2.26-win.1",
+      "assetName": "sha256-54a95ae46983-DeebotNexus-windows.dn-ota",
+      "sha256": "54a95ae4698369aa64a026fa66b97202b2442518100853896b983186a7f87065",
+      "length": 28119422,
+      "payloadSha256": "3d1565db784ed0c903c44fb2311eac1dec47301e3ae00158367349bd0b86a233",
+      "tauriSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTelFpK2diWXIxTTM5T3ZtYUF0R3gwbENLVkpnQUwvSDFNdXFKY2loamZBVWV1Y0w0cXBDV0h6dGZXNExnMDludFRvOW5DQXpVTnVzYmlGU3FiL280Sm0zMlNQbHhsRUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQxMzQzCWZpbGU6RGVlYm90TmV4dXMtbWFpbi13aW5kb3dzLXg4Nl82NC0wLjIuMjYtd2luLjEtc2V0dXAuZXhlClNlb1k5MGNTYkdhdzZZeUtTaFhRZ29yYmF4VVpsL01GcDlmaWtyWStTcWxtRGExcUhEazNEdmk2bmF4RnFKMEJFYU5nSnIwYmthK28wVCtIU2l3bkRRPT0K",
+      "encryption": {
+        "format": "dn-ota",
+        "payloadPath": "payloads/DeebotNexus-main-windows-x86_64-0.2.26-win.1-setup.exe",
+        "keyId": "main-app-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-54a95ae46983-DeebotNexus-windows.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-54a95ae46983-DeebotNexus-windows.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:darwin-aarch64:lds-log-viewer:0.1.49",
+      "kind": "plugin",
+      "platform": "darwin-aarch64",
+      "id": "lds-log-viewer",
+      "name": "LDS 日志查看器",
+      "version": "0.1.49",
+      "hostVersion": {
+        "min": "0.2.18-mac.1",
+        "max": null
+      },
+      "assetName": "sha256-e546a1a1f2f6-lds-log-viewer-darwin-aarch64-0.1.49.dn-ota",
+      "sha256": "e546a1a1f2f6119bd769811a5cdb60a057fba58f069f55da976f5dc99c272f3e",
+      "length": 2614898,
+      "changelog": "「合并拆分同目录」紧邻打开日志，文件区显示进度，可直接打开拆分后的会话。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/lds-log-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-e546a1a1f2f6-lds-log-viewer-darwin-aarch64-0.1.49.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-e546a1a1f2f6-lds-log-viewer-darwin-aarch64-0.1.49.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:darwin-aarch64:llaser-log-viewer:0.2.6",
+      "kind": "plugin",
+      "platform": "darwin-aarch64",
+      "id": "llaser-log-viewer",
+      "name": "结构光日志查看器",
+      "version": "0.2.6",
+      "hostVersion": {
+        "min": "0.2.17-mac.1",
+        "max": null
+      },
+      "assetName": "sha256-d6f38a3c058f-llaser-log-viewer-darwin-aarch64-0.2.6.dn-ota",
+      "sha256": "d6f38a3c058fef653c8d1a3058f3085a51d48058507587ca758960d26e98ab4c",
+      "length": 1351938,
+      "changelog": "「合并拆分同目录」紧邻打开日志，文件区显示进度，可直接打开拆分后的会话。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/llaser-log-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-d6f38a3c058f-llaser-log-viewer-darwin-aarch64-0.2.6.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-d6f38a3c058f-llaser-log-viewer-darwin-aarch64-0.2.6.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:windows-x86_64:lds-log-viewer:0.1.49",
+      "kind": "plugin",
+      "platform": "windows-x86_64",
+      "id": "lds-log-viewer",
+      "name": "LDS 日志查看器",
+      "version": "0.1.49",
+      "hostVersion": {
+        "min": "0.2.17-win.1",
+        "max": null
+      },
+      "assetName": "sha256-a73d1653a496-lds-log-viewer-windows-x86_64-0.1.49.dn-ota",
+      "sha256": "a73d1653a496e21823ec7cdf5af13eb967b54aee8deb9905762850c82f778933",
+      "length": 4377285,
+      "changelog": "「合并拆分同目录」紧邻打开日志，文件区显示进度，可直接打开拆分后的会话。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/lds-log-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-a73d1653a496-lds-log-viewer-windows-x86_64-0.1.49.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-a73d1653a496-lds-log-viewer-windows-x86_64-0.1.49.dn-ota"
+        }
+      ]
+    },
+    {
+      "targetId": "plugin:windows-x86_64:llaser-log-viewer:0.2.6",
+      "kind": "plugin",
+      "platform": "windows-x86_64",
+      "id": "llaser-log-viewer",
+      "name": "结构光日志查看器",
+      "version": "0.2.6",
+      "hostVersion": {
+        "min": "0.2.16-win.1",
+        "max": null
+      },
+      "assetName": "sha256-a3b4ea681bfb-llaser-log-viewer-windows-x86_64-0.2.6.dn-ota",
+      "sha256": "a3b4ea681bfb790643dee4fe1f966b4d874cd60ac3f69ddf8cadc5d570fa7f8d",
+      "length": 2970542,
+      "changelog": "「合并拆分同目录」紧邻打开日志，文件区显示进度，可直接打开拆分后的会话。",
+      "requiresManualConfigReview": false,
+      "encryption": {
+        "format": "dn-ota",
+        "payloadRoot": "payloads/plugins/llaser-log-viewer",
+        "keyId": "plugin-ota-v1"
+      },
+      "locations": [
+        {
+          "kind": "githubRelease",
+          "url": "https://github.com/acer-0606/deebotnexus-ota-site/releases/download/v0.2/sha256-a3b4ea681bfb-llaser-log-viewer-windows-x86_64-0.2.6.dn-ota"
+        },
+        {
+          "kind": "snapshotMirror",
+          "path": "assets/sha256-a3b4ea681bfb-llaser-log-viewer-windows-x86_64-0.2.6.dn-ota"
+        }
+      ]
+    }
+  ],
+  "signature": "bd4cc43dba06dd1423d49d55b14b46d7ed3e674ddadbf9744bf49fbd31abb73364e5f9d0d0cfff702b8f6c5d94af72ae9d3b99954b09bfe8922f764db2326300"
+}
