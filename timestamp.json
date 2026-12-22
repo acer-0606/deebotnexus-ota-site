@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 108,
-  "snapshotId": "v0.2-20261222-swimming-mac-0.2.28",
-  "snapshotPath": "snapshots/v0.2-20261222-swimming-mac-0.2.28/snapshot.json",
-  "snapshotSha256": "0317254ed499f8db2861ac9d4d42960f8bab78b7cd158e25817f653c1e04ea00",
+  "version": 109,
+  "snapshotId": "v0.2-20261222-pds2601-mac29-win28",
+  "snapshotPath": "snapshots/v0.2-20261222-pds2601-mac29-win28/snapshot.json",
+  "snapshotSha256": "8ead2d8856bff57128c5ce65302063772e8cd87385523a33c0e5b46cef2ae0bf",
   "snapshotLength": 43727,
-  "publishedAt": "2026-12-22T09:30:59.066Z",
-  "expiresAt": "2027-01-21T09:30:59.066Z",
-  "signature": "7ac500c2163b1de3d86717325f972e762eb9644c7bffc5fc4f4a8ae609672ab63020c26a388c59fa97a85c4e243193777e111565fa6a9dbf2c35783dc4c56803"
+  "publishedAt": "2026-12-22T11:34:37.022Z",
+  "expiresAt": "2027-01-21T11:34:37.022Z",
+  "signature": "f68325dd15a83ae62eac64c34a7667376e3d3e8b4cbe10e416a95d993000a1d737819c3975fe3fa91ab9e10439ee86cb335e683329f2f15598df503a3bfd7105"
 }
