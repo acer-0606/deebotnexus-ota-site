@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "kind": "deebotOtaTimestamp",
   "channel": "stable",
-  "version": 109,
-  "snapshotId": "v0.2-20261222-pds2601-mac29-win28",
-  "snapshotPath": "snapshots/v0.2-20261222-pds2601-mac29-win28/snapshot.json",
-  "snapshotSha256": "8ead2d8856bff57128c5ce65302063772e8cd87385523a33c0e5b46cef2ae0bf",
-  "snapshotLength": 43727,
-  "publishedAt": "2026-12-22T11:34:37.022Z",
-  "expiresAt": "2027-01-21T11:34:37.022Z",
-  "signature": "f68325dd15a83ae62eac64c34a7667376e3d3e8b4cbe10e416a95d993000a1d737819c3975fe3fa91ab9e10439ee86cb335e683329f2f15598df503a3bfd7105"
+  "version": 110,
+  "snapshotId": "v0.2-20261230-mac30-win29",
+  "snapshotPath": "snapshots/v0.2-20261230-mac30-win29/snapshot.json",
+  "snapshotSha256": "7ff6aacc48763551a8fefc6a0bb3262ea523afa4730f3d4490639377cbf2e942",
+  "snapshotLength": 43719,
+  "publishedAt": "2026-12-30T01:10:19.532Z",
+  "expiresAt": "2031-12-30T01:10:19.532Z",
+  "signature": "7df96542de37382c8ea21b0859c4ac36a7f3d7fb2ad1e5e72af4a850e42e925ed42082111a6c1c9263009c080a954ae58987dba8e4ea35360e6f9f2f16986407"
 }
